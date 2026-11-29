@@ -45,10 +45,10 @@ const phone = "+201023462890";
 const selectedProjectCount = 4;
 const featuredSkills = [
   "Machine learning",
+  "Data analysis",
   "Deep learning",
   "Computer vision",
   "NLP (Arabic & English)",
-  "Data analysis",
   "Agentic AI",
   "RAG systems",
   "Robotics",
@@ -516,9 +516,9 @@ export default function App() {
             </h1>
             <div className="hero-description">
               <p>
-                AI engineer & robotics builder.
-                <br /> Turning language, data, and sensors into things you can
-                actually use.
+                Data science and machine learning engineer.
+                <br /> I build predictive models and language tools, and also
+                work on robotics and automation.
               </p>
               <div className="hero-actions">
                 <a className="button primary" href="#projects">
@@ -575,27 +575,28 @@ export default function App() {
           <div className="about-grid">
             <div className="about-story">
               <p>
-                I’m Amr Mohamed Taher, an AI engineer and robotics team
-                supervisor based in Egypt.
+                I’m Amr Mohamed Taher, a data science and machine learning
+                engineer based in Egypt.
               </p>
               <p>
-                I help product and research teams build prototypes they can
-                test, from Arabic language tools to sensor-based automation. I
-                like seeing how a prototype behaves with real inputs. I built an
-                irrigation system that waters plants based on soil moisture and
-                co-developed e3raab, which shows learners how each word
-                functions in an Arabic sentence.
+                I help product and research teams analyze data and build models
+                they can test. I use Python and SQL, and I like seeing how
+                prototypes behave with real inputs. I’ve explored diabetes risk
+                prediction with health data and co-developed e3raab, which
+                shows learners how words function in Arabic sentences.
+              </p>
+              <p>
+                I completed the DEPI Microsoft Machine Learning Engineer track.
+                I scored 99% in NTI’s machine learning training and 98% in the
+                NTI/Huawei AI track.
               </p>
               <p>
                 I started by programming EV3 robots. My team placed first in the
                 project category at Egypt’s FIRST LEGO League, and I’ve
                 supervised the SCH Club robotics team at New Mansoura University
-                since November 2024. I scored 99% in NTI’s machine learning
-                training and 98% in the NTI/Huawei AI track.
+                since November 2024.
               </p>
               <p>
-                I work with Python, C++, and Git on projects in machine
-                learning, deep learning, Arabic NLP, and robotics.{" "}
                 <a href="#contact">Get in touch to discuss your project.</a>
               </p>
             </div>
@@ -682,9 +683,8 @@ export default function App() {
               <h2 id="work-title">Ideas, put to work.</h2>
             </div>
             <p className="section-description">
-              Explore the software and hardware
-              <br />
-              behind my experiments.
+              Data science, machine learning,
+              <br /> and robotics projects.
             </p>
           </div>
           <div className="project-tools">

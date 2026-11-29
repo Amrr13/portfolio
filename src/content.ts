@@ -23,6 +23,14 @@ export const projects: Project[] = [
     tags: ['Arabic NLP', 'Machine learning'],
   },
   {
+    id: 'diabetes',
+    title: 'Diabetes Risk Prediction',
+    category: 'AI & ML',
+    summary: 'A machine learning project exploring risk prediction from health data.',
+    detail: 'I used health data to explore how machine learning can estimate diabetes risk. This was a data analysis and modeling project.',
+    tags: ['Machine learning', 'Data analysis'],
+  },
+  {
     id: 'exam-detector',
     title: 'Online Exam Monitoring',
     category: 'AI & ML',
@@ -45,14 +53,6 @@ export const projects: Project[] = [
     summary: 'A sensor-based filtration prototype that monitors water quality.',
     detail: 'The system reads water quality in real time and uses those readings to control the direction of water flow.',
     tags: ['IoT', 'Sensors', 'Automation'],
-  },
-  {
-    id: 'diabetes',
-    title: 'Diabetes Risk Prediction',
-    category: 'AI & ML',
-    summary: 'A machine learning project exploring risk prediction from health data.',
-    detail: 'I used health data to explore how machine learning can estimate diabetes risk. This was a data analysis and modeling project.',
-    tags: ['Machine learning', 'Data analysis'],
   },
   {
     id: 'vacuum',
@@ -90,19 +90,19 @@ export const projects: Project[] = [
 
 export const skills = [
   {
-    title: 'AI & data',
+    title: 'Data science & ML',
     items: [
+      'Data analysis',
       'Machine learning',
+      'Mathematical modeling',
       'Deep learning',
       'Computer vision',
       'NLP (Arabic & English)',
       'Agentic AI',
       'RAG systems',
-      'Data analysis',
-      'Mathematical modeling',
     ],
   },
-  { title: 'Programming & tools', items: ['Python', 'C++', 'HTML', 'CSS', 'Git', 'GitHub', 'SQL', 'PyTorch', 'Keras'] },
+  { title: 'Programming & tools', items: ['Python', 'SQL', 'PyTorch', 'Keras', 'Git', 'GitHub', 'C++', 'HTML', 'CSS'] },
   { title: 'Robotics & collaboration', items: ['LEGO Mindstorms EV3', 'IoT', 'Sensors', 'Automation', 'Team supervision', 'Project management'] },
 ];
 
