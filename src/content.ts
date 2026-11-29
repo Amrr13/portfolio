@@ -1,7 +1,7 @@
 export const github = 'https://github.com/Amrr13';
 export const age = 21;
 
-export const categories = ['All projects', 'AI & ML', 'Robotics', 'Hardware'] as const;
+export const categories = ['All projects', 'AI & ML', 'Web Apps', 'Robotics'] as const;
 export type Category = (typeof categories)[number];
 
 export type Project = {
@@ -11,9 +11,54 @@ export type Project = {
   summary: string;
   detail: string;
   tags: string[];
+  screenshot?: { src: string; alt: string };
 };
 
 export const projects: Project[] = [
+  {
+    id: 'autoweight',
+    title: 'AutoWeight',
+    category: 'AI & ML',
+    summary: 'A machine learning workspace that takes a CSV from data preparation through model training and export.',
+    detail: 'Upload a CSV and choose what you want to predict. AutoWeight profiles the data, prepares it for training, and compares candidate models. You can train and validate a model, try predictions on new rows, inspect what drove those predictions, and export the workflow as readable Python.',
+    tags: ['Machine learning', 'Tabular data', 'Model selection', 'Explainable AI'],
+    screenshot: {
+      src: '/projects/autoweight.jpeg',
+      alt: 'AutoWeight Data Studio with CSV upload and navigation for model discovery, training, and export',
+    },
+  },
+  {
+    id: 'agent-swarm',
+    title: 'Multi-AI Agent Swarm',
+    category: 'AI & ML',
+    summary: 'Four AI agents share the work of planning, researching, building, and testing a Python project.',
+    detail: 'The planner breaks a task into steps, the researcher gathers evidence, the coder writes the implementation, and the QA agent runs tests. When tests fail, the workflow can send the code back for revision. The dashboard shows progress and lets users download the resulting code, tests, and research together.',
+    tags: ['Agentic AI', 'LangGraph', 'Python', 'Automated testing'],
+    screenshot: {
+      src: '/projects/swarm.jpeg',
+      alt: 'Swarm Studio interface introducing the four-agent workflow',
+    },
+  },
+  {
+    id: 'campus-finder',
+    title: 'Lost and Found Campus',
+    category: 'Web Apps',
+    summary: 'A New Mansoura University prototype that helps students report missing items and find likely matches.',
+    detail: 'Students post lost or found items and can include photos. The prototype compares reports by item details, location, and time to suggest possible matches. It also demonstrates ownership checks and a pickup flow so students can see how the return process would work.',
+    tags: ['Web app', 'Photo analysis', 'Item matching', 'Campus tools'],
+    screenshot: {
+      src: '/projects/campus-finder.jpeg',
+      alt: 'Lost and Found Campus demo feed showing found-item listings and filters',
+    },
+  },
+  {
+    id: 'study-coach',
+    title: 'AI Study Coach',
+    category: 'AI & ML',
+    summary: 'A team project that uses lecture materials and quiz results to help Egyptian university students decide what to revise.',
+    detail: 'The team is building a coach that turns lecture materials into summaries and quizzes, then adjusts a study plan based on performance. My work focuses on the student knowledge model, which uses quiz-answer history to estimate mastery for each topic and identify where a student needs more practice.',
+    tags: ['Data science', 'Student modeling', 'Adaptive learning'],
+  },
   {
     id: 'e3raab',
     title: 'Arabic Grammar Analyzer',
@@ -45,46 +90,6 @@ export const projects: Project[] = [
     summary: 'A LEGO Mindstorms EV3 robot built for FIRST LEGO League.',
     detail: 'I developed and programmed an EV3 robot with the team that placed first in the project category at Egypt’s FIRST LEGO League.',
     tags: ['LEGO Mindstorms', 'Robot programming'],
-  },
-  {
-    id: 'water-filter',
-    title: 'Smart Water Filter',
-    category: 'Hardware',
-    summary: 'A sensor-based filtration prototype that monitors water quality.',
-    detail: 'The system reads water quality in real time and uses those readings to control the direction of water flow.',
-    tags: ['IoT', 'Sensors', 'Automation'],
-  },
-  {
-    id: 'vacuum',
-    title: 'Autonomous Vacuum Cleaner',
-    category: 'Robotics',
-    summary: 'An AI-assisted vacuum cleaner prototype designed to navigate autonomously.',
-    detail: 'I integrated machine learning into a vacuum cleaner to explore how it could navigate a space and adapt its cleaning path.',
-    tags: ['Robotics', 'AI', 'Automation'],
-  },
-  {
-    id: 'helpbot',
-    title: 'HelpBot',
-    category: 'Robotics',
-    summary: 'A robotics prototype for detecting gas and flames.',
-    detail: 'HelpBot combines gas and flame sensing with an automated response. The prototype includes a SIM module for alerts and a mechanism for responding to detected flames.',
-    tags: ['Robotics', 'Hardware', 'Sensors'],
-  },
-  {
-    id: 'irrigation',
-    title: 'Automatic Irrigation',
-    category: 'Hardware',
-    summary: 'A soil moisture sensor system that automates plant watering.',
-    detail: 'I built an irrigation system that reads soil moisture and uses it to decide when to water plants.',
-    tags: ['Sensors', 'Automation'],
-  },
-  {
-    id: 'piezo',
-    title: 'Piezoelectric Generator',
-    category: 'Hardware',
-    summary: 'A prototype that converts pressure into electricity.',
-    detail: 'I designed a generator using piezoelectric materials to explore how pressure from a passing vehicle could generate electricity.',
-    tags: ['Hardware', 'Energy'],
   },
 ];
 

@@ -683,8 +683,8 @@ export default function App() {
               <h2 id="work-title">Ideas, put to work.</h2>
             </div>
             <p className="section-description">
-              Data science, machine learning,
-              <br /> and robotics projects.
+              Projects in data science, AI,
+              <br /> web apps, and robotics.
             </p>
           </div>
           <div className="project-tools">
@@ -743,7 +743,7 @@ export default function App() {
                 <ProjectCard
                   key={project.id}
                   project={project}
-                  featured={project.id === "e3raab"}
+                  featured={project.id === "autoweight"}
                   open={() => setOverlay({ project })}
                 />
               ))}
