@@ -52,6 +52,18 @@ export const projects: Project[] = [
     },
   },
   {
+    id: 'bawaqi',
+    title: 'Bawaqi',
+    category: 'Web Apps',
+    summary: 'A bilingual workshop app for planning plywood cuts and reusing offcuts in mechanical linkages.',
+    detail: 'Enter the plywood you have and get a cut layout based on its dimensions. Bawaqi tracks the usable offcuts so you can carry them into Motion Lab to design four-bar or six-bar linkages. The lab compares a mechanism’s predicted path with measured motion so you can see where it departs from the target.',
+    tags: ['Cut planning', 'Material reuse', 'Mechanism design'],
+    screenshot: {
+      src: '/projects/bawaqi.jpeg',
+      alt: 'Bawaqi workshop demo showing plywood stock, a desk organizer assembly, and cutting controls',
+    },
+  },
+  {
     id: 'study-coach',
     title: 'AI Study Coach',
     category: 'AI & ML',
@@ -66,14 +78,6 @@ export const projects: Project[] = [
     summary: 'An Arabic grammar analyzer that breaks a sentence down word by word.',
     detail: 'Built with a team at New Mansoura University, e3raab uses natural language processing to identify the grammatical roles of words in Arabic text, a practice known as iʿrāb.',
     tags: ['Arabic NLP', 'Machine learning'],
-  },
-  {
-    id: 'diabetes',
-    title: 'Diabetes Risk Prediction',
-    category: 'AI & ML',
-    summary: 'A machine learning project exploring risk prediction from health data.',
-    detail: 'I used health data to explore how machine learning can estimate diabetes risk. This was a data analysis and modeling project.',
-    tags: ['Machine learning', 'Data analysis'],
   },
   {
     id: 'exam-detector',

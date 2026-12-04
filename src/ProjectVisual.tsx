@@ -1,5 +1,4 @@
 import {
-  Activity,
   BookOpenCheck,
   Bot,
   Cpu,
@@ -43,22 +42,6 @@ const scenes: Record<string, ReactNode> = {
         <Bot strokeWidth={1.6} />
       </div>
       <div className="pv-route-end" />
-    </div>
-  ),
-  diabetes: (
-    <div className="pv-health">
-      <div className="pv-health__disc">
-        <Activity strokeWidth={1.6} />
-      </div>
-      <div className="pv-health__bars">
-        <i />
-        <i />
-        <i />
-        <i />
-        <i />
-        <i />
-        <i />
-      </div>
     </div>
   ),
   "study-coach": (

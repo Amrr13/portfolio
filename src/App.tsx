@@ -581,9 +581,9 @@ export default function App() {
               <p>
                 I help product and research teams analyze data and build models
                 they can test. I use Python and SQL, and I like seeing how
-                prototypes behave with real inputs. I’ve explored diabetes risk
-                prediction with health data and co-developed e3raab, which
-                shows learners how words function in Arabic sentences.
+                prototypes behave with real inputs. My projects include
+                AutoWeight, a workspace for training models on CSV data, and
+                e3raab, a tool I co-developed to explain Arabic grammar.
               </p>
               <p>
                 I completed the DEPI Microsoft Machine Learning Engineer track.

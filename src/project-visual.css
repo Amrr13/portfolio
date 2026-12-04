@@ -51,9 +51,6 @@
   background: #ffede5;
   color: var(--pv-navy);
 }
-.project-visual--diabetes {
-  background: #e8efff;
-}
 
 .pv-language {
   position: relative;
@@ -223,60 +220,6 @@
   border-radius: 50%;
 }
 
-.pv-health {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: 230px;
-  height: 176px;
-}
-.pv-health__disc {
-  display: grid;
-  place-items: center;
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
-  background: var(--pv-white);
-  color: var(--pv-orange);
-  border: 1px solid #2352eb15;
-}
-.pv-health__disc svg {
-  width: 56px;
-  height: 56px;
-}
-.pv-health__bars {
-  position: absolute;
-  bottom: 18px;
-  left: 22px;
-  right: 22px;
-  display: flex;
-  justify-content: center;
-  align-items: end;
-  gap: 7px;
-  height: 41px;
-}
-.pv-health__bars i {
-  width: 13px;
-  height: 30%;
-  background: var(--pv-blue);
-  border: 3px solid var(--pv-pale);
-  box-sizing: content-box;
-  transform-origin: bottom;
-  transition: transform 300ms ease;
-}
-.pv-health__bars i:nth-child(2),
-.pv-health__bars i:nth-child(6) {
-  height: 49%;
-}
-.pv-health__bars i:nth-child(3),
-.pv-health__bars i:nth-child(5) {
-  height: 75%;
-}
-.pv-health__bars i:nth-child(4) {
-  height: 100%;
-  background: var(--pv-orange);
-}
-
 @media (prefers-reduced-motion: no-preference) {
   :is(.project-card:hover, .project-card:focus-within)
     .pv-language__sentence
@@ -289,9 +232,6 @@
   }
   :is(.project-card:hover, .project-card:focus-within) .pv-robot {
     transform: translate(53px, 0) rotate(5deg);
-  }
-  :is(.project-card:hover, .project-card:focus-within) .pv-health__bars i {
-    transform: scaleY(1.18);
   }
 }
 
