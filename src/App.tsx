@@ -152,7 +152,7 @@ function DetailDialog({
               <ArabicAnalyzer />
             ) : (
               <div className="detail-art">
-                <ProjectVisual project={project} />
+                <ProjectVisual project={project} expanded />
               </div>
             )}
           </div>

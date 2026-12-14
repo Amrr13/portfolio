@@ -1,5 +1,4 @@
 import {
-  BookOpenCheck,
   Bot,
   Cpu,
   UserRound,
@@ -44,14 +43,29 @@ const scenes: Record<string, ReactNode> = {
       <div className="pv-route-end" />
     </div>
   ),
-  "study-coach": (
-    <div className="pv-study">
-      <BookOpenCheck size={72} strokeWidth={1.45} />
-    </div>
-  ),
 };
 
-export default function ProjectVisual({ project }: { project: Project }) {
+export default function ProjectVisual({
+  project,
+  expanded = false,
+}: {
+  project: Project;
+  expanded?: boolean;
+}) {
+  if (project.gallery) {
+    const images = expanded ? project.gallery : project.gallery.slice(0, 2);
+    return (
+      <div className={expanded ? "project-gallery" : "project-gallery-preview"}>
+        {images.map(({ src, alt, caption, width, height }) => (
+          <figure key={src}>
+            <img src={src} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
+            {expanded && <figcaption>{caption}</figcaption>}
+          </figure>
+        ))}
+      </div>
+    );
+  }
+
   if (project.screenshot) {
     return (
       <img

@@ -4,6 +4,14 @@ export const age = 21;
 export const categories = ['All projects', 'AI & ML', 'Web Apps', 'Robotics'] as const;
 export type Category = (typeof categories)[number];
 
+type ProjectScreenshot = {
+  src: string;
+  alt: string;
+  caption: string;
+  width: number;
+  height: number;
+};
+
 export type Project = {
   id: string;
   title: string;
@@ -12,6 +20,7 @@ export type Project = {
   detail: string;
   tags: string[];
   screenshot?: { src: string; alt: string };
+  gallery?: [ProjectScreenshot, ...ProjectScreenshot[]];
 };
 
 export const projects: Project[] = [
@@ -68,8 +77,31 @@ export const projects: Project[] = [
     title: 'AI Study Coach',
     category: 'AI & ML',
     summary: 'A team project that uses lecture materials and quiz results to help Egyptian university students decide what to revise.',
-    detail: 'The team is building a coach that turns lecture materials into summaries and quizzes, then adjusts a study plan based on performance. My work focuses on the student knowledge model, which uses quiz-answer history to estimate mastery for each topic and identify where a student needs more practice.',
-    tags: ['Data science', 'Student modeling', 'Adaptive learning'],
+    detail: 'Our team is building a coach that turns lecture materials into summaries and quizzes, then adjusts study plans based on performance. I contribute to the iOS app and work on the student knowledge model, which uses quiz-answer history to estimate mastery by topic and identify where a student needs more practice.',
+    tags: ['iOS Developer', 'Data science', 'Student modeling', 'Adaptive learning'],
+    gallery: [
+      {
+        src: '/projects/study-coach-iphone.webp',
+        alt: 'Study Coach iPhone chat with suggested prompts, upload and quiz shortcuts, and navigation tabs',
+        caption: 'Study Coach on iPhone',
+        width: 621,
+        height: 1350,
+      },
+      {
+        src: '/projects/study-coach-onboarding.webp',
+        alt: 'Study Coach iPhone onboarding in Arabic explaining how to upload a lecture',
+        caption: 'Arabic onboarding',
+        width: 621,
+        height: 1350,
+      },
+      {
+        src: '/projects/study-coach-watch.webp',
+        alt: 'Study Coach on Apple Watch showing daily study progress and a data structures topic',
+        caption: 'Daily plan on Apple Watch',
+        width: 374,
+        height: 446,
+      },
+    ],
   },
   {
     id: 'e3raab',
@@ -111,7 +143,7 @@ export const skills = [
       'RAG systems',
     ],
   },
-  { title: 'Programming & tools', items: ['Python', 'SQL', 'PyTorch', 'Keras', 'Git', 'GitHub', 'C++', 'HTML', 'CSS'] },
+  { title: 'Programming & tools', items: ['iOS Developer', 'Python', 'SQL', 'PyTorch', 'Keras', 'Git', 'GitHub', 'C++', 'HTML', 'CSS'] },
   { title: 'Robotics & collaboration', items: ['LEGO Mindstorms EV3', 'IoT', 'Sensors', 'Automation', 'Team supervision', 'Project management'] },
 ];
 
